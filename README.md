@@ -113,3 +113,7 @@ Yazılım, paylaşarak büyüyen bir ekosistemdir. Bu mimari yolculuk hakkındak
 
 ---
 > *"Mükemmellik, eklenecek bir şey kalmadığında değil, çıkarılacak bir şey kalmadığında elde edilir." - Antoine de Saint-Exupery*
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
